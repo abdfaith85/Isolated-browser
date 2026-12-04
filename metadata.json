@@ -1,0 +1,6 @@
+{
+  "name": "IsolatedBrowser",
+  "description": "متصفح معزول يعتمد على محرك GeckoView لفتح بيئات وتبويبات مفصولة البيانات مع حماية التتبع وتثبيت إضافات فايرفوكس.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

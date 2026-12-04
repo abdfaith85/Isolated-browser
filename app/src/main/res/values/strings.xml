@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">IsolatedBrowser</string>
+    <string name="env_prefix">بيئة</string>
+    <string name="new_tab_desc">فتح بيئة معزولة جديدة</string>
+    <string name="close_tab_desc">إغلاق البيئة</string>
+    <string name="url_hint">اكتب رابطاً أو ابحث عبر DuckDuckGo...</string>
+    <string name="clear_url_desc">مسح الرابط</string>
+    <string name="menu_desc">خيارات البيئة</string>
+    <string name="tracking_shield_desc">حماية التتبع مفعلة</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_forward">تقدم</string>
+    <string name="action_reload">تحديث</string>
+    <string name="action_stop">إيقاف</string>
+    <string name="action_wipe">مسح البيئة</string>
+    <string name="options_title">خيارات %1$s</string>
+    <string name="option_desktop_ua">تبديل User-Agent لوضع سطح المكتب</string>
+    <string name="option_mobile_ua">تبديل User-Agent لوضع الهاتف</string>
+    <string name="option_install_xpi">تثبيت إضافة Firefox (.xpi)</string>
+    <string name="option_wipe_env">تصفير بيانات هذه البيئة</string>
+    <string name="option_close_env">إغلاق البيئة الحالية</string>
+    <string name="xpi_dialog_title">تثبيت إضافة Firefox (.xpi)</string>
+    <string name="xpi_dialog_hint">https://addons.mozilla.org/.../addon.xpi</string>
+    <string name="xpi_dialog_subtitle">أدخل رابط ملف الإضافة (.xpi) لتثبيته في محرك GeckoView</string>
+    <string name="action_install">تثبيت</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="toast_env_wiped">تم تصفير بيانات %1$s بالكامل</string>
+    <string name="toast_xpi_success">تم تثبيت الإضافة بنجاح</string>
+    <string name="toast_xpi_error">فشل تثبيت الإضافة: %1$s</string>
+    <string name="toast_desktop_mode">تم التبديل لوضع سطح المكتب</string>
+    <string name="toast_mobile_mode">تم التبديل لوضع الهاتف</string>
+    <string name="ua_badge_desktop">سطح المكتب</string>
+    <string name="isolated_subtitle">جلسة معزولة • %1$s</string>
+    <string name="runtime_error_title">تعذر تشغيل محرك GeckoView</string>
+    <string name="runtime_error_retry">إعادة المحاولة</string>
+</resources>
